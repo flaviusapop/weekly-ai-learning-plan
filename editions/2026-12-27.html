@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekly AI learning plan for Dec 27–Jan 2, about 12 hours – Weekly AI learning plan</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../style.css">
+</head><body>
+<header class="site"><a href="../index.html">Weekly AI learning plan</a><a href="../index.html">Archive</a></header>
+<main>
+<p class="muted" style="color:var(--muted);margin:0">Edition of Sun, Dec 27, 2026</p>
+<h1>Weekly AI learning plan for Dec 27–Jan 2, about 12 hours</h1>
+<p>I based the taste check on your recent X bookmarks: evals for AI workflows, multi-agent setups for checking trade ideas, Greg Isenberg on building agents quickly, and the Orca multi-bot notes. Your Substack saved posts, read separately, point the same way: agentic knowledge bases, agent skills and handoffs, agent memory and CLAUDE.md upkeep, AI-native product management, and Claude for investing and trading psychology. I used them as taste only and did not include those saved posts. The search window is roughly Dec 6–27, mostly Dec 12–26. AI Engineer conference talks are left to Brief C on Caught Up, so they are not repeated here. Every link was checked and loads.</p>
+<p>This week is about how the people who build agents actually work with them, how to tell when a model or an agent is quietly going off track, and how to stress-test trading ideas with AI, plus a design and B2B marketing track on designing products with AI and on brand and pipeline work.</p>
+<h2>Must Watch (3)</h2>
+<ol>
+<li><a href="https://lexfridman.com/boris-cherny-katelyn-lesse/" target="_blank" rel="noopener noreferrer">Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507</a>, Boris Cherny and Katelyn Lesse with Lex Fridman, about 2h 34m <span class="badge new">new</span>. A Dec 20 conversation with the creator of Claude Code and the lead of Claude platform engineering, covering how Claude now writes essentially all of Claude Code, strategies for working with it, multi-agent systems and swarms, and a long harness-engineering chapter (from about 2:03:08). Both guests work at Anthropic, so weigh the company perspective. If time is short, the chapters on working with Claude (18:28), multi-agent systems (54:52) and harness engineering are the core.</li>
+<li><a href="https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones" target="_blank" rel="noopener noreferrer">Building AI agents with Angie Jones</a>, Angie Jones with Gergely Orosz on The Pragmatic Engineer, about 1h 23m <span class="badge new">new</span>. A Dec 16 practitioner interview with a maintainer of the open-source Goose agent: at Block, about 95% of roughly 3,500 engineers used AI, yet shipping speed stayed flat until agents started picking up whole pieces of work. She lays out the building blocks of an agent (loop, model, tools, context, memory), when to use skills versus AGENTS.md, how Goose combines unit tests with evals, and what Block's security team learned red-teaming it.</li>
+<li><a href="https://latent.space/p/goodfire-2/" target="_blank" rel="noopener noreferrer">Do AI Models Know When They're Cheating? — Daniel Balsam, Goodfire CTO</a>, Daniel Balsam with swyx on Latent Space, about 1h 32m <span class="badge new">new</span>. A Dec 26 deep dive on interpretability as a debugging tool for agents: testing alignment by leaving a loophole open, tracing reward hacks, and replaying flagged moments (on Kimi K3, 28.6% of replays from flagged moments led to an attempted hack versus 1.1% from matched controls). The intro also covers recent agent-oversight incidents. Goodfire sells interpretability tools, so weigh the framing.</li>
+</ol>
+<h2>1) AI agents and workflows (about 1h 11m)</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=oUxt3qG3QvE" target="_blank" rel="noopener noreferrer">Poteto's secret to quality AI Code</a>, Lauren Tan (Poteto) with Scott and CJ on Syntax, about 29m <span class="badge new">new</span>. A Dec 16 conversation on shipping thousands of PRs a month without drowning in slop: hardening the agent's environment, cutting unsolicited markdown and comments, putting context in directory structure and file names, and using formal verification (TLA+ and Lean) to correct agents. Practical follow-up to the poteto prompt you bookmarked earlier.</li>
+<li><a href="https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review" target="_blank" rel="noopener noreferrer">Opus 5.6 &amp; Sonnet 5.6 review: Great code, terrible taste</a>, Claire Vo on How I AI, about 42m <span class="badge new">new</span>. Claire spent a week running Opus 5.6 and Sonnet 5.6 on real work and found Opus powerful but spiky, while Sonnet handled repeatable jobs at half the price. Useful specifics: start at high effort, give Opus tight scope and checkpoints, and use budgeted overnight runs with a time limit, spending cap and evidence bar. It is a model review recorded right after launch, and the episode has sponsor reads.</li>
+</ul>
+<h2>2) Investing and trading with AI (about 48m)</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=R3mj0hLx0Sk" target="_blank" rel="noopener noreferrer">Using AI to Generate High Quality Trade Ideas</a>, Philip Klein (ITPM) on the Institute of Trading channel, about 33m <span class="badge new">new</span>. A conference talk, published Dec 12, on using AI for macro and sector research and for screening trade ideas, including how to avoid confirmation bias and keep the process rule-driven. The talk was recorded in September, and the description promotes ITPM's mentoring programs.</li>
+<li><a href="https://www.youtube.com/watch?v=ucDivwasUYY" target="_blank" rel="noopener noreferrer">Claude Tried to Break My Trading Strategy</a>, IPDATrader on YouTube, about 15m <span class="badge new">new</span>. A Dec 25 walkthrough where the author gives Claude a Z-score mean-reversion strategy on EUR/USD and asks it to attack it, then lets Claude search 48,600 variants and holds back three years of prices for a final out-of-sample test. A clear, skeptical look at overfitting and trading costs, close to the multi-agent trade-review idea you bookmarked.</li>
+</ul>
+<h2>3) Product and building with AI (about 2h 22m)</h2>
+<ul>
+<li><a href="https://latent.space/p/yc-ai/" target="_blank" rel="noopener noreferrer">How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed</a>, Jared Friedman with Basil Chatha on Latent Space, about 1h 9m <span class="badge new">new</span>. A Dec 21 inside story of how AI coding changed YC itself: a codebase past 4 million lines, most partners writing code again, and founders who can go from zero to $2M ARR or pivot several times within one batch. Useful for seeing how fast small teams can now build and change direction.</li>
+<li><a href="https://www.youtube.com/watch?v=qHrXR1KYVjg" target="_blank" rel="noopener noreferrer">How To Be A Great Engineer In The AI Era | Mitchell Hashimoto</a>, Mitchell Hashimoto with Ryan Peterman on The Peterman Pod, about 1h 13m <span class="badge new">new</span>. A Dec 14 interview with the HashiCorp co-founder and Ghostty creator on whether he still reads and writes code, why he thinks "AI slop" can be a good thing, and what level of engineer today's models resemble. A grounded builder's view on where human engineering skill still matters.</li>
+</ul>
+<h2>4) Design and B2B marketing with AI (about 2h 13m)</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=2SXW5PuvoiU" target="_blank" rel="noopener noreferrer">Alex Cornell - The Prototype That Became Muse</a>, Alex Cornell on Dive Club, about 1h <span class="badge new">new</span>. A Dec 16 deep dive, done entirely on the Figma canvas, into how Muse (Meta's AI agent app) went from an early prototype to the shipped product, including how Cornell's own design workflow has changed with AI and the patterns Muse uses for malleable software.</li>
+<li><a href="https://www.youtube.com/watch?v=cOshhe1hXX4" target="_blank" rel="noopener noreferrer">How B2B Marketing Teams Use AI to Drive Pipeline (Intent, Buying Groups &amp; Lead Scoring)</a>, Jess Lytle with Morgan Cole (Red Canary), Lisa Cole (2X) and Jean Cameron (Demandbase) on Exit Five, about 59m <span class="badge new">new</span>. A Dec 20 roundtable of B2B marketing leaders on using AI and intent signals to find in-market buyers earlier, treating buying groups rather than leads as the unit, forecasting pipeline, and why traditional lead scoring is breaking. Demandbase sells intent data, so weigh that panelist's angle.</li>
+<li><a href="https://newsletter.mkt1.co/p/invisible-products-part-2" target="_blank" rel="noopener noreferrer">How 7 developer-focused companies built visible brands</a>, Emily Kramer on MKT1, about 15m read <span class="badge new">new</span>. A Dec 22 B2B brand strategy piece on what happens when agents use products on people's behalf and the product becomes invisible: a "5 S's" framework (second product, stats, services, ecosystem, spectacles) with case studies of Vercel, ElevenLabs and OpenRouter.</li>
+</ul>
+<h2>Suggested order</h2>
+<ul>
+<li>Sun: Poteto on Syntax, then IPDATrader's "Claude Tried to Break My Trading Strategy".</li>
+<li>Mon: Must Watch #2 (Angie Jones on The Pragmatic Engineer).</li>
+<li>Tue: Claire Vo's Opus 5.6 and Sonnet 5.6 review, then Philip Klein on AI trade ideas.</li>
+<li>Wed: Must Watch #3 (Daniel Balsam on Latent Space).</li>
+<li>Thu: Jared Friedman on Y Combinator's AI reinvention.</li>
+<li>Fri: Must Watch #1 (Boris Cherny and Katelyn Lesse on Lex Fridman).</li>
+<li>Sat: Mitchell Hashimoto on The Peterman Pod.</li>
+<li>Sun (design track): Alex Cornell on designing Muse.</li>
+<li>Wed (design track): Exit Five's B2B pipeline roundtable, then Emily Kramer's MKT1 brand piece.</li>
+</ul>
+<p>Total: about 12 hours (about 9.8 hours for you plus a 2.2-hour design track).</p>
+<nav class="pn"><a class="prev" href="2026-12-20.html">&larr; Previous<br><small>Sun, Dec 20, 2026</small></a><span class="ph"></span></nav>
+<footer>Static page, no trackers.</footer>
+</main></body></html>
